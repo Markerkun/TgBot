@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "TelegramBot.Controllers.BotController",
+    "Method": "Get",
+    "RelativePath": "api/bot",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TelegramBot.Controllers.BotController",
+    "Method": "PostAsync",
+    "RelativePath": "api/bot",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "update",
+        "Type": "Telegram.Bot.Types.Update",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

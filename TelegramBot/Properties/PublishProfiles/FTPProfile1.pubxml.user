@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAGrJpbJgTR0+198VgmInkwgAAAAACAAAAAAAQZgAAAAEAACAAAACmTmeCYCToiUvQhqqaqy0rkQiQnKOh4yXQzQvFVC3JoAAAAAAOgAAAAAIAACAAAACGe7AIb9SFnHE34OHsGZmZ0np5oIL3T7/wsoJYhgI+HiAAAAALVYzqyVnDiyPBbfnyb8itPra9VBcPXLLKKoqdcKiOYEAAAABcu0pM8DytJdiwJYgfxZH+0tVBhLAuVPLl7vww7EI8P+Qdjhk9iPCWfQ7xPlnVOcn1e4F1q/QAOIYArJHWgn5o</EncryptedPassword>
+    <_PublishTargetUrl>ftp://192.52.242.121/www.tgbotik.somee.com/</_PublishTargetUrl>
+    <History>True|2026-04-21T17:22:59.5112921Z||;False|2026-04-21T20:19:19.3761984+03:00||;True|2026-04-21T19:57:00.3089619+03:00||;True|2026-04-21T18:03:19.8571946+03:00||;True|2026-04-21T17:45:21.5579426+03:00||;True|2026-04-21T17:37:55.2731135+03:00||;True|2026-04-21T17:34:07.4676328+03:00||;True|2026-04-21T17:30:03.3516836+03:00||;True|2026-04-21T17:21:41.5600959+03:00||;True|2026-04-21T17:09:09.8230278+03:00||;False|2026-04-21T17:06:55.2888129+03:00||;False|2026-04-21T17:04:07.5665263+03:00||;False|2026-04-21T17:03:50.3328874+03:00||;False|2026-04-21T17:03:43.4916242+03:00||;True|2026-04-21T16:54:46.9272109+03:00||;True|2026-04-21T16:34:23.8476514+03:00||;True|2026-04-21T16:29:59.9885697+03:00||;False|2026-04-21T16:28:27.6655873+03:00||;True|2026-04-21T16:21:18.8957861+03:00||;True|2026-04-20T07:34:49.7259218+03:00||;True|2026-04-20T07:26:57.4387790+03:00||;False|2026-04-20T07:24:49.5970033+03:00||;False|2026-04-20T07:24:43.5542542+03:00||;True|2026-04-20T07:10:03.9722964+03:00||;False|2026-04-20T07:09:33.9003153+03:00||;True|2026-04-20T07:07:04.0845981+03:00||;False|2026-04-20T07:06:23.7416084+03:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="appsettings.Development.json">
+      <publishTime>04/09/2026 20:14:04</publishTime>
+    </File>
+    <File Include="appsettings.json">
+      <publishTime>04/09/2026 20:14:04</publishTime>
+    </File>
+    <File Include="Microsoft.AspNetCore.OpenApi.dll">
+      <publishTime>04/29/2025 21:44:52</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.Configuration.Abstractions.dll">
+      <publishTime>01/25/2026 19:29:12</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.DependencyInjection.Abstractions.dll">
+      <publishTime>01/25/2026 19:27:44</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.Diagnostics.Abstractions.dll">
+      <publishTime>01/25/2026 19:31:34</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.FileProviders.Abstractions.dll">
+      <publishTime>01/25/2026 19:29:34</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.Hosting.Abstractions.dll">
+      <publishTime>01/25/2026 19:32:08</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.Logging.Abstractions.dll">
+      <publishTime>01/25/2026 19:30:58</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.Options.dll">
+      <publishTime>01/25/2026 19:31:08</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.Primitives.dll">
+      <publishTime>01/25/2026 19:27:06</publishTime>
+    </File>
+    <File Include="Microsoft.OpenApi.dll">
+      <publishTime>06/08/2024 12:15:10</publishTime>
+    </File>
+    <File Include="OpenAI.dll">
+      <publishTime>04/04/2026 03:10:20</publishTime>
+    </File>
+    <File Include="Quartz.dll">
+      <publishTime>03/04/2026 11:00:40</publishTime>
+    </File>
+    <File Include="runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll">
+      <publishTime>01/25/2026 19:29:32</publishTime>
+    </File>
+    <File Include="runtimes/win/lib/net9.0/System.Text.Encodings.Web.dll">
+      <publishTime>01/25/2026 19:26:26</publishTime>
+    </File>
+    <File Include="System.ClientModel.dll">
+      <publishTime>03/17/2026 00:18:42</publishTime>
+    </File>
+    <File Include="System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>01/25/2026 19:27:34</publishTime>
+    </File>
+    <File Include="System.IO.Pipelines.dll">
+      <publishTime>01/25/2026 19:27:16</publishTime>
+    </File>
+    <File Include="System.Memory.Data.dll">
+      <publishTime>01/25/2026 19:33:10</publishTime>
+    </File>
+    <File Include="System.Net.ServerSentEvents.dll">
+      <publishTime>12/12/2025 18:54:50</publishTime>
+    </File>
+    <File Include="System.Text.Encodings.Web.dll">
+      <publishTime>01/25/2026 19:27:26</publishTime>
+    </File>
+    <File Include="System.Text.Json.dll">
+      <publishTime>01/25/2026 19:32:20</publishTime>
+    </File>
+    <File Include="Telegram.Bot.dll">
+      <publishTime>05/03/2026 02:51:56</publishTime>
+    </File>
+    <File Include="TelegramBot.deps.json">
+      <publishTime>04/21/2026 20:21:41</publishTime>
+    </File>
+    <File Include="TelegramBot.dll">
+      <publishTime>04/21/2026 20:21:40</publishTime>
+    </File>
+    <File Include="TelegramBot.exe">
+      <publishTime>04/21/2026 20:21:40</publishTime>
+    </File>
+    <File Include="TelegramBot.pdb">
+      <publishTime>04/21/2026 20:21:40</publishTime>
+    </File>
+    <File Include="TelegramBot.runtimeconfig.json">
+      <publishTime>04/20/2026 07:24:18</publishTime>
+    </File>
+    <File Include="TelegramBot.staticwebassets.endpoints.json">
+      <publishTime>04/20/2026 07:01:07</publishTime>
+    </File>
+    <File Include="web.config">
+      <publishTime>04/21/2026 20:21:41</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
